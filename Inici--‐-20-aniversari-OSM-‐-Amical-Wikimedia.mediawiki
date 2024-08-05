@@ -1,0 +1,42 @@
+Benvingudes, benvinguts a aquesta celebració de la Comunitat Catalana d'OpenStreetMap i d'Amical Wikimedia.
+
+Com ho celebrarem?
+
+La nostra intenció és millorar la nostra col·laboració entre aquests dos projectes.
+En aquest cas concret cercarem tots els articles de wikidata presents a OpenStreetMap  - d’aquí en endavant OSM  - (i si no ho són ja trigueu en afegir-los) i completar-los amb fotografia.
+
+Com ho farem?
+
+Farem servir l’aplicació web Mapcomplete per tal d’establir una plataforma que ens permeti editar OSM.
+-Aquesta plataforma permet un mínim nivell d’edició que no requereix grans coneixements tècnics del nostre projecte “parlant-nos” en un correcte català, en llenguatge natural, sense etiquetes ni claus.
+
+S’estableixen tres fases: 
+
+Primera fase
+
+Connectant-vos a aquest enllaç podreu veure, si us apropeu, en el mapa tot de creus vermelles que seran elements a comprovar si disposen de fotografia a Wikimedia Commons. En el cas que això ja sigui així cal omplir la data de comprovació amb la data d’avui.
+Això apareixerà a la clau “check_date” amb el valor que li hagueu donat a la data. Implicarà que es canviï la marca de la creu vermella per un tic verd.
+
+Segona fase
+
+La segona serà la de recollida de dades a través de Mapcomplete i un servidor d’imatges amb accés públic com és IMGur.
+En cas que l’article no tingui imatge es pot fer servir el formulari de sota la mateixa pàgina per afegir-la. Aquesta, si no heu canviat la configuració del vostre Mapcomplete, implicarà pujar-la amb llicència cc0 a IMGur , i per tant compatible amb Wikimedia Commons.
+Per part d’OSM quedarà vinculada a l’item concret amb la clau “image”
+Un cop finalitzat aquest procés cal actualitzar la data de comprovació
+amb la data d’avui.
+Això apareixerà a la clau “check_date” amb el valor que li hagueu donat a la data. Implicarà que es canviï la marca de la creu vermella per un tic verd.
+
+Tercera fase
+
+Regularment la comunitat catalana d’OpenStreetMap es compromet a revisar la zona de Catalunya i actualitzar a Wikimedia Commons totes les imatges amb llicència cc0 fruit d’aquest projecte de col·laboració. Es farà mitjançant l’eina Overpass, d’OpenStreetMap.
+En acabat el projecte haurà afegit a Wikimedia Commons totes aquelles imatges que faltin.
+Enllaços:
+
+Catalunya excepte Barcelona (no enfocar tota Barcelona per sobre d’aquest zoom,a causa del volum d’ítems pot penjar l’aplicació)
+
+https://mapcomplete.org/theme.html?z=13&&userlayout=https%3A%2F%2Fraw.githubusercontent.com%2Fosm-catalan%2Fwikidataimg%2Fmain%2Fwikidataimg.json
+
+Barcelona zoom 17
+
+https://mapcomplete.org/theme.html?z=12.3&lat=41.396904532890915&lon=2.1733228769760444&userlayout=https%3A%2F%2Fraw.githubusercontent.com%2Fosm-catalan%2Fwikidataimg%2Fmain%2Fwikidataimgbcn.json
+
