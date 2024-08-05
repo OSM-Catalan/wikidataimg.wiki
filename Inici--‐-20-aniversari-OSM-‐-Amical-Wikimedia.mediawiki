@@ -26,6 +26,8 @@ Un cop finalitzat aquest procés cal actualitzar la data de comprovació
 amb la data d’avui.
 Això apareixerà a la clau “check_date” amb el valor que li hagueu donat a la data. Implicarà que es canviï la marca de la creu vermella per un tic verd.
 
+(Nota: en el cas que no agradi IMGur sempre us queda la possibilitat de detectar l’ítem sense imatges via aquest Mapcomplete, connectar-vos vosaltres mateixos a Wikimedia Commons i pujar la imatge com feu habitualment, llavors tornar al Mapcomplete, veure com s’actualitza i surt la fotografia i llavors des d’aquí actualitzar la data i seguir la resta del procés.)
+
 Tercera fase
 
 Regularment la comunitat catalana d’OpenStreetMap es compromet a revisar la zona de Catalunya i actualitzar a Wikimedia Commons totes les imatges amb llicència cc0 fruit d’aquest projecte de col·laboració. Es farà mitjançant l’eina Overpass, d’OpenStreetMap.
