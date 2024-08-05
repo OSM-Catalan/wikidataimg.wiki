@@ -34,7 +34,7 @@ Enllaços:
 
 Catalunya excepte Barcelona (no enfocar tota Barcelona per sobre d’aquest zoom,a causa del volum d’ítems pot penjar l’aplicació)
 
-https://mapcomplete.org/theme.html?z=13&&userlayout=https%3A%2F%2Fraw.githubusercontent.com%2Fosm-catalan%2Fwikidataimg%2Fmain%2Fwikidataimg.json
+https://mapcomplete.org/theme.html?z=13&userlayout=https%3A%2F%2Fraw.githubusercontent.com%2Fosm-catalan%2Fwikidataimg%2Fmain%2Fwikidataimg.json
 
 Barcelona zoom 17
 
